@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TodoMauiApp.Views.CompletedPage"
+             Title="Completed"
+             BackgroundColor="#F5F5F0">
+
+    <Grid RowDefinitions="Auto,*" Padding="24,30,24,16">
+
+        <!-- Header -->
+        <VerticalStackLayout Grid.Row="0" Spacing="4" Margin="0,0,0,16">
+            <Label Text="COMPLETED"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#1A1A1A"
+                   HorizontalOptions="Start"/>
+            <Label Text="YOUR FINISHED TASKS"
+                   FontSize="11"
+                   TextColor="#999990"
+                   CharacterSpacing="4"
+                   HorizontalOptions="Start"/>
+            <BoxView HeightRequest="1" BackgroundColor="#DDDDD5" Margin="0,8,0,0"/>
+        </VerticalStackLayout>
+
+        <!-- CollectionView -->
+        <CollectionView Grid.Row="1"
+                        x:Name="CompletedCollectionView"
+                        ItemsSource="{Binding CompletedItems}"
+                        SelectionMode="None"
+                        BackgroundColor="#F5F5F0">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="0,14" RowSpacing="4" BackgroundColor="#F5F5F0">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="40"/>
+                            <ColumnDefinition Width="40"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Label Grid.Column="0"
+                               Text="{Binding item_name}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               TextColor="#888880"
+                               VerticalOptions="Center">
+                            <Label.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnItemTapped"/>
+                            </Label.GestureRecognizers>
+                        </Label>
+
+                        <!-- Delete Button -->
+                        <Button Grid.Column="1"
+                                Text="✕"
+                                FontSize="16"
+                                BackgroundColor="Transparent"
+                                TextColor="#AAAAAA"
+                                Clicked="OnDeleteClicked"
+                                CommandParameter="{Binding .}"
+                                WidthRequest="40"
+                                HeightRequest="40"
+                                Padding="0" Margin="0"/>
+
+                        <!-- Edit Button -->
+                        <Button Grid.Column="2"
+                                Text="✏️"
+                                FontSize="16"
+                                BackgroundColor="Transparent"
+                                TextColor="#AAAAAA"
+                                Clicked="OnEditClicked"
+                                CommandParameter="{Binding .}"
+                                WidthRequest="40"
+                                HeightRequest="40"
+                                Padding="0" Margin="0"/>
+
+                        <!-- Separator -->
+                        <BoxView Grid.Row="0" Grid.ColumnSpan="3"
+                                 HeightRequest="1"
+                                 BackgroundColor="#DDDDD5"
+                                 VerticalOptions="End"
+                                 Margin="0,10,0,-14"/>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

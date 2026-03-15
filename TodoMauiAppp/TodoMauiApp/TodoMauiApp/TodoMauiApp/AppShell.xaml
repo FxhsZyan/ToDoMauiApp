@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="TodoMauiApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:TodoMauiApp.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Shell.BackgroundColor="#F5F5F0"
+    Shell.TitleColor="#1A1A1A"
+    Shell.TabBarBackgroundColor="#F5F5F0"
+    Shell.TabBarForegroundColor="#1A1A1A"
+    Shell.TabBarTitleColor="#1A1A1A"
+    Shell.TabBarUnselectedColor="#AAAAAA">
+
+    <TabBar>
+        <!-- ToDo Tab -->
+        <ShellContent
+            Title="To Do"
+            ContentTemplate="{DataTemplate local:TodoPage}"
+            Route="TodoPage"/>
+
+        <!-- Completed Tab -->
+        <ShellContent
+            Title="Completed"
+            ContentTemplate="{DataTemplate local:CompletedPage}"
+            Route="CompletedPage"/>
+
+        <!-- Profile Tab -->
+        <ShellContent
+            Title="Profile"
+            ContentTemplate="{DataTemplate local:ProfilePage}"
+            Route="ProfilePage"/>
+    </TabBar>
+
+</Shell>

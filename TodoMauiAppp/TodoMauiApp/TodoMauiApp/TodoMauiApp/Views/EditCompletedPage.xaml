@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TodoMauiApp.Views.EditCompletedPage"
+             Title="Edit"
+             BackgroundColor="#F5F5F0">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,Auto,*,Auto,Auto,Auto" Padding="24,30,24,16" RowSpacing="14">
+
+        <!-- Back Navigation -->
+        <Label Grid.Row="0"
+               Text="← COMPLETED"
+               FontSize="11"
+               CharacterSpacing="2"
+               TextColor="#4A4A4A"
+               HorizontalOptions="Start">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnBackClicked"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+        <!-- Header -->
+        <VerticalStackLayout Grid.Row="1" Spacing="4">
+            <Label Text="EDIT TASK"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#1A1A1A"/>
+            <BoxView HeightRequest="1" BackgroundColor="#DDDDD5" Margin="0,8,0,0"/>
+        </VerticalStackLayout>
+
+        <!-- Title Entry -->
+        <Entry Grid.Row="2"
+               x:Name="TitleEntry"
+               TextColor="#1A1A1A"
+               BackgroundColor="#EEEEE8"
+               FontSize="15"/>
+
+        <!-- Details Label -->
+        <Label Grid.Row="3"
+               Text="DETAILS"
+               FontSize="11"
+               CharacterSpacing="2"
+               TextColor="#999990"
+               Margin="0,6,0,0"/>
+
+        <!-- Details Editor -->
+        <Editor Grid.Row="4"
+                x:Name="DetailsEditor"
+                TextColor="#1A1A1A"
+                BackgroundColor="#EEEEE8"
+                FontSize="14"
+                AutoSize="TextChanges"/>
+
+        <!-- Update Button -->
+        <Button Grid.Row="5"
+                Text="UPDATE"
+                BackgroundColor="#1A1A1A"
+                TextColor="#F5F5F0"
+                FontSize="13"
+                CharacterSpacing="2"
+                CornerRadius="2"
+                HeightRequest="55"
+                Clicked="OnUpdateClicked"
+                Margin="0,10,0,0"/>
+
+        <!-- Incomplete Button -->
+        <Button Grid.Row="6"
+                Text="MARK INCOMPLETE"
+                BackgroundColor="#4A4A4A"
+                TextColor="#F5F5F0"
+                FontSize="13"
+                CharacterSpacing="2"
+                CornerRadius="2"
+                HeightRequest="55"
+                Clicked="OnIncompleteClicked"/>
+
+        <!-- Delete Button -->
+        <Button Grid.Row="7"
+                Text="DELETE"
+                BackgroundColor="#DDDDD5"
+                TextColor="#1A1A1A"
+                FontSize="13"
+                CharacterSpacing="2"
+                CornerRadius="2"
+                HeightRequest="55"
+                Clicked="OnDeleteClicked"/>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\signuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\signuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\signinpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\signinpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\editcompletedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\editcompletedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\edittodopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\edittodopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\todopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\todopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\completedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\completedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\addtodopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\addtodopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\todopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\todopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\completedpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\completedpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\editcompletedpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\editcompletedpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\edittodopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\edittodopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\services\\tododataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\services\\tododataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\signinpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\signinpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\addtodopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\addtodopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\views\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\views\\signuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|c:\\users\\hansen\\downloads\\todomauiapp\\todomauiapp\\todomauiapp\\models\\todoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620206-AA8B-86F6-4F2E-E5BC3A783A3F}|TodoMauiApp\\TodoMauiApp.csproj|solutionrelative:todomauiapp\\models\\todoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\ProfilePage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\ProfilePage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:29:42.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignInPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignInPage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\SignInPage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignInPage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\SignInPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:00:46.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\AppShell.xaml",
+              "RelativeToolTip": "TodoMauiApp\\AppShell.xaml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:30:10.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignUpPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignUpPage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\SignUpPage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignUpPage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\SignUpPage.xaml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAhwBEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:02:26.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditCompletedPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditCompletedPage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\EditCompletedPage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditCompletedPage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\EditCompletedPage.xaml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:27:06.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditTodoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditTodoPage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\EditTodoPage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditTodoPage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\EditTodoPage.xaml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:24:55.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\AppShell.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:30:21.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TodoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\TodoPage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\TodoPage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\TodoPage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\TodoPage.xaml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAAHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T11:47:24.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CompletedPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\CompletedPage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\CompletedPage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\CompletedPage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\CompletedPage.xaml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:25:38.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddTodoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\AddTodoPage.xaml",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\AddTodoPage.xaml",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\AddTodoPage.xaml",
+              "RelativeToolTip": "TodoMauiApp\\Views\\AddTodoPage.xaml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-15T09:24:23.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\MauiProgram.cs",
+              "RelativeToolTip": "TodoMauiApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:33:44.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditTodoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditTodoPage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\EditTodoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditTodoPage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\EditTodoPage.xaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwBIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:25:04.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TodoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\TodoPage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\TodoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\TodoPage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\TodoPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:23:48.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditCompletedPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditCompletedPage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\EditCompletedPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\EditCompletedPage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\EditCompletedPage.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:27:13.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CompletedPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\CompletedPage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\CompletedPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\CompletedPage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\CompletedPage.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:25:46.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Services\\AuthService.cs",
+              "RelativeToolTip": "TodoMauiApp\\Services\\AuthService.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAkwM0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:34:37.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TodoDataService.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Services\\TodoDataService.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Services\\TodoDataService.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Services\\TodoDataService.cs",
+              "RelativeToolTip": "TodoMauiApp\\Services\\TodoDataService.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAowIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:35:04.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SignInPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignInPage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\SignInPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignInPage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\SignInPage.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAowE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:01:32.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\App.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:03:05.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:29:58.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddTodoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\AddTodoPage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\AddTodoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\AddTodoPage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\AddTodoPage.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA0wBkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:24:29.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SignUpPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignUpPage.xaml.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Views\\SignUpPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Views\\SignUpPage.xaml.cs",
+              "RelativeToolTip": "TodoMauiApp\\Views\\SignUpPage.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:02:52.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Models\\User.cs",
+              "RelativeToolTip": "TodoMauiApp\\Models\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:33:47.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ToDoClass.cs",
+              "DocumentMoniker": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Models\\ToDoClass.cs",
+              "RelativeDocumentMoniker": "TodoMauiApp\\Models\\ToDoClass.cs",
+              "ToolTip": "C:\\Users\\Hansen\\Downloads\\TodoMauiApp\\TodoMauiApp\\TodoMauiApp\\Models\\ToDoClass.cs",
+              "RelativeToolTip": "TodoMauiApp\\Models\\ToDoClass.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:59:26.039Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
